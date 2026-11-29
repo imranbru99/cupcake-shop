@@ -249,5 +249,7 @@ Staff: counter and kitchen updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
